@@ -18,3 +18,6 @@ Static support and privacy pages for FG apps, ready for GitHub Pages.
 
 The site automatically follows the visitor's browser language when it is English,
 French, Simplified Chinese, or Japanese. A language switcher is also provided.
+=======
+# fg-app-support
+resources of fg apps

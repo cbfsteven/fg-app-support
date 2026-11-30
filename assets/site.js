@@ -1,5 +1,5 @@
 const siteConfig = {
-  supportEmail: "cbfself@gmail.com"
+  supportEmail: "hifengge@outlook.com"
 };
 
 const supportedLanguages = ["en", "zh", "fr", "ja"];

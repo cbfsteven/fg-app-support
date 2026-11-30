@@ -8,7 +8,7 @@ Static support and privacy pages for FG apps, ready for GitHub Pages.
 2. In the repository, open **Settings → Pages**.
 3. Select **Deploy from a branch**, choose `main` and `/(root)`, then save.
 
-Public support email: `cbfself@gmail.com`
+Public support email: `hifengge@outlook.com`
 
 ## Public pages
 

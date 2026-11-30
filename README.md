@@ -4,11 +4,11 @@ Static support and privacy pages for FG apps, ready for GitHub Pages.
 
 ## Before publishing
 
-1. Open `assets/site.js`.
-2. Replace `YOUR_SUPPORT_EMAIL@example.com` with the public support email address.
-3. Commit and push this directory to a public GitHub repository.
-4. In the repository, open **Settings → Pages**.
-5. Select **Deploy from a branch**, choose `main` and `/(root)`, then save.
+1. Commit and push this directory to a public GitHub repository.
+2. In the repository, open **Settings → Pages**.
+3. Select **Deploy from a branch**, choose `main` and `/(root)`, then save.
+
+Public support email: `cbfself@gmail.com`
 
 ## Public pages
 

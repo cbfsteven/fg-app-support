@@ -1,5 +1,5 @@
 const siteConfig = {
-  supportEmail: "YOUR_SUPPORT_EMAIL@example.com"
+  supportEmail: "cbfself@gmail.com"
 };
 
 const supportedLanguages = ["en", "zh", "fr", "ja"];
@@ -33,14 +33,11 @@ function setLanguage(language) {
 }
 
 function configureEmail() {
-  const isPlaceholder = siteConfig.supportEmail.includes("YOUR_SUPPORT_EMAIL");
   document.querySelectorAll(".support-email").forEach((element) => {
     element.textContent = siteConfig.supportEmail;
-    element.classList.toggle("is-placeholder", isPlaceholder);
 
     if (element.tagName === "A") {
-      element.href = isPlaceholder ? "#email-not-configured" : `mailto:${siteConfig.supportEmail}`;
-      if (isPlaceholder) element.setAttribute("aria-disabled", "true");
+      element.href = `mailto:${siteConfig.supportEmail}`;
     }
   });
 }

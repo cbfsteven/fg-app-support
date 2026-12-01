@@ -15,8 +15,10 @@ Public support email: `hifengge@outlook.com`
 - `/` — FG app support home
 - `/workout-rhythm/privacy.html` — privacy policy
 - `/workout-rhythm/support.html` — support page
+- `/big-sign/privacy.html` — Big Sign privacy policy
+- `/big-sign/support.html` — Big Sign support page
 
-The site automatically follows the visitor's browser language when it is English,
+The home page and Workout Rhythm pages automatically follows the visitor's browser language when it is English,
 French, Simplified Chinese, or Japanese. A language switcher is also provided.
 =======
 # fg-app-support

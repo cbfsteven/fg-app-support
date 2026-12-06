@@ -16,9 +16,10 @@ function preferredLanguage() {
 }
 
 function setLanguage(language) {
-  const selected = supportedLanguages.includes(language) ? language : "en";
+  const pageLanguages = document.documentElement.dataset.pageLanguages?.split(" ") ?? supportedLanguages;
+  const selected = pageLanguages.includes(language) ? language : "en";
   document.documentElement.lang = selected === "zh" ? "zh-Hans" : selected;
-  localStorage.setItem("fg-language", selected);
+  if (pageLanguages.includes(language)) localStorage.setItem("fg-language", selected);
 
   document.querySelectorAll("[data-lang]").forEach((element) => {
     element.classList.toggle("is-active", element.dataset.lang === selected);

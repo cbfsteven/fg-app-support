@@ -19,6 +19,8 @@ Public support email: `hifengge@outlook.com`
 - `/big-sign/support.html` — Big Sign support page
 - `/linear-cutting-optimizer/privacy.html` — Linear Cutting Optimizer privacy policy
 - `/linear-cutting-optimizer/support.html` — Linear Cutting Optimizer support page
+- `/sunlight-tracker/privacy.html` — Sunlight Tracker privacy policy (English and Simplified Chinese)
+- `/sunlight-tracker/support.html` — Sunlight Tracker support page (English and Simplified Chinese)
 
 The home page and Workout Rhythm pages automatically follows the visitor's browser language when it is English,
 French, Simplified Chinese, or Japanese. A language switcher is also provided.

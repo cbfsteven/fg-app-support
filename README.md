@@ -12,6 +12,8 @@ Public support email: `hifengge@outlook.com`
 
 ## Public pages
 
+- `/deskdays/privacy.html` — FG DeskDays privacy policy (English and Simplified Chinese)
+- `/deskdays/support.html` — FG DeskDays support (English and Simplified Chinese)
 - `/` — FG app support home
 - `/workout-rhythm/privacy.html` — privacy policy
 - `/workout-rhythm/support.html` — support page
